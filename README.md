@@ -2,7 +2,7 @@
 
 Un lienzo para practicar dibujo: seguís las guías trazo por trazo y la app te puntúa los ejercicios. Es una versión temprana.
 
-**[Descargar la última versión](https://github.com/valentinmontesdeoca2-spec/dibuneko-releases/releases/latest)**
+**[Descargar la última versión](https://github.com/vjaeden/dibuneko-releases/releases/latest)**
 
 ## Cómo abrirlo
 
